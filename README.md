@@ -42,8 +42,8 @@ As imagens do aplicativo estão disponíveis na pasta `assets/`.
 | Tela | Descrição | Imagem |
 |------|-----------|--------|
 | Splash | Tela inicial do aplicativo | <img src="./assets/01.png" width="200" height="450"/> |
-| Home | Lista de abastecimentos cadastrados | <img src="./assets/02.png" width="200" height="450"/> |
-| Cadastro | Modal para adicionar ou editar um abastecimento | <img src="./assets/03.png" width="200" height="450"/> |
+| Home | Lista de abastecimentos cadastrados | <img src="./assets/03.png" width="200" height="450"/> |
+| Cadastro | Modal para adicionar ou editar um abastecimento | <img src="./assets/02.png" width="200" height="450"/> |
 
 ---
 
